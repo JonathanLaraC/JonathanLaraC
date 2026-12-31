@@ -1,11 +1,19 @@
 <img src="assets/header.svg" alt="Jonathan Lara — @JonathanLaraC" width="100%" />
 
-**EN:** Building practical, offline-first business software (ERP, POS, WMS & SaaS) designed for corner stores through full warehouses.  
-**ES:** Desarrollo software empresarial Offline-First (ERP, POS, WMS y SaaS) práctico y resistente para tiendas de barrio y grandes almacenes.
+**EN:** Colombian entrepreneur, founder, and full-stack software architect behind **Colosux** and **Colosalex**. Beyond open-source ERP, I design and ship end-to-end production platforms across **fintech, e-commerce, SaaS, booking systems, messaging automation, real-time sync engines, and self-hosted cloud infrastructure** — combining clean UI craft with resilient engineering across multiple languages.
 
-| Featured Open Source · Destacado | Stack | License |
+**ES:** Empresario colombiano, fundador y arquitecto de software full-stack detrás de **Colosux** y **Colosalex**. Más allá del ERP de código abierto, diseño y llevo a producción plataformas completas en **fintech, e-commerce, SaaS multi-sucursal, sistemas de reservas, automatización y mensajería, sincronización en tiempo real e infraestructura cloud/VPS propia**, uniendo diseño limpio con ingeniería sólida en múltiples lenguajes.
+
+| Area · Área | What I Build · Lo que Construyo |
+| :--- | :--- |
+| **SaaS, Booking & Services** | Multi-tenant platforms, appointment & service management, CRM flows, and automated WhatsApp Cloud API / omnichannel notifications. *(Plataformas SaaS, reservas, gestión multi-sucursal y automatización omnicanal).* |
+| **Fintech & E-Commerce** | Financial & credit control apps, storefronts, Shopify Liquid customization, SEO/Shopping feeds, checkout flows, and billing. *(Microfinanzas, crédito, tiendas online, pasarelas y facturación).* |
+| **ERP, POS & Offline-First** | High-speed POS, FEFO Kardex inventory, multi-niche WMS, IndexedDB offline queues, and real-time WebSocket reconciliation. *(Cajas POS, inventario, bodegas WMS y operación sin internet).* |
+| **Cloud, Security & DevOps** | Self-hosted Docker & Dokploy clusters, Nginx hardening, RBAC, rate-limiting, and multi-language APIs (Rust, Go, Java, PHP, Python, Node.js). *(Infraestructura VPS, seguridad e integración continua).* |
+
+| Featured Open Source · Proyecto Público Destacado | Stack | License |
 | :--- | :--- | :---: |
-| **[`colosux-erp`](https://github.com/JonathanLaraC/colosux-erp)** — Open-source offline-first ERP, POS & customizable WMS | `Angular 22` · `Rust` · `TypeScript` · `Docker` | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-0D5C46?style=flat-square)](https://github.com/JonathanLaraC/colosux-erp/blob/main/LICENSE) |
+| **[`colosux-erp`](https://github.com/JonathanLaraC/colosux-erp)** — Flagship open-source offline-first ERP, POS & customizable WMS (`Colosux ERP 2027`) | `Angular 22` · `Rust` · `TypeScript` · `Docker` | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-0D5C46?style=flat-square)](https://github.com/JonathanLaraC/colosux-erp/blob/main/LICENSE) |
 
 #### Languages · Lenguajes
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Sass](https://img.shields.io/badge/Sass%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0D5C46?style=flat-square&logo=postgresql&logoColor=white) ![Liquid](https://img.shields.io/badge/Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Bash](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
